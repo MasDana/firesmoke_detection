@@ -1,0 +1,9 @@
+path: /lokasi/dataset/FASDD_CV_Kaggle_Training
+train: images/train
+val: images/val
+test: images/test
+
+nc: 2
+names:
+  0: fire
+  1: smoke
