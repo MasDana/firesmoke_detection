@@ -10,6 +10,6 @@ Pillow==13.0.0
 python-dotenv==1.2.4
 PyYAML==6.0.4
 torch==2.5.1+cu121
-ultralytics==8.4.215
+ultralytics==8.4.182
 python-multipart==0.0.26
 uvicorn[standard]==0.44.0
