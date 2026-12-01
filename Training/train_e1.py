@@ -12,7 +12,7 @@ from ultralytics import YOLO
 ROOT = Path(__file__).resolve().parents[1]
 
 CONFIG = ROOT / "Configs" / "train_base.yaml"
-WEIGHTS = ROOT / "yolo11n.pt"
+WEIGHTS = ROOT / "Training" / "yolo11n.pt"
 
 DATA = ROOT / "Data" / "data.yaml"
 

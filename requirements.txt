@@ -1,13 +1,15 @@
-torch==2.9.1
-torchvision==0.24.1
-ultralytics==8.4.182
+--extra-index-url https://download.pytorch.org/whl/cu121
+
 albumentations==2.0.8
-opencv-python==5.0.0.93
-numpy==2.5.2
-PyYAML==6.0.3
-pandas==3.0.5
-Pillow==12.3.0
-matplotlib==3.11.1
-fastapi==0.141.1
-uvicorn==0.53.0
-python-multipart==0.0.32
+fastapi==0.165.0
+numpy==2.3.5
+opencv_contrib_python==4.13.0.92
+opencv_python==4.13.0.92
+opencv_python_headless==4.13.0.92
+Pillow==13.0.0
+python-dotenv==1.2.4
+PyYAML==6.0.4
+torch==2.5.1+cu121
+ultralytics==8.4.182
+python-multipart==0.0.26
+uvicorn[standard]==0.44.0
