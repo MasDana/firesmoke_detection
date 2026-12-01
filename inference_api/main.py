@@ -25,11 +25,10 @@ def health_check():
 @app.post("/predict")
 async def predict(
     file: UploadFile = File(...),
-    confidence: float = Query(default=0.25, gt=0, le=1)
 ):
     image = await validate_image(file)
 
-    result = run_inference(image, confidence)
+    result = run_inference(image)
 
     predictions = []
 
