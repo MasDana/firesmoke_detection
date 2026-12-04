@@ -99,7 +99,7 @@ names:
   1: smoke
 ```
 
-**Catatan:** `/lokasi/dataset/FASDD_CV_Kaggle_Training` hanya merupakan contoh. Ganti dengan lokasi folder dataset yang sebenarnya. Pada Windows, proses pembuatan *symbolic link* oleh `prepare_dataset.py` mungkin memerlukan izin tambahan.
+**Catatan:** `/lokasi/dataset/FASDD_CV_Kaggle_Training` hanya merupakan contoh. Ganti dengan lokasi folder dataset yang sebenarnya.
 
 ## 6. Pelatihan Model
 
