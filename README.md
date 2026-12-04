@@ -6,7 +6,7 @@ Model yang sudah dilatih juga digunakan dalam REST API berbasis FastAPI agar pen
 
 ## 1. Dataset
 
-Dataset yang digunakan adalah [FASDD_CV](https://universe.roboflow.com/forestfiresmoke/fasdd_cv-dx83j), yang memiliki dua kelas, yaitu `fire` dan `smoke`.
+Dataset yang digunakan adalah [FASDD_CV](https://doi.org/10.57760/sciencedb.j00104.00103), yang memiliki dua kelas, yaitu `fire` dan `smoke`.
 
 Setelah pemeriksaan dan penghapusan tiga gambar dengan anotasi yang tidak valid, jumlah dataset yang digunakan adalah:
 
